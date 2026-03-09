@@ -1,25 +1,20 @@
-
 {
-    "Filme-favorito":{
-        "nome": "Panico",
-        "ano": 1996,
-        "Diretor": "Wes Craven",
-        "genero": "terror"
-    }
-}
-{
-    "Um-aluno":{
-        "nome": "Nicolas",
-        "idade": 17,
-        "notas": 10,
-        "aprovado": true
-    }
-}
-{
-    "Um-produto":{
-        "nome": " akko fun60 pro",
-        "preco": "$300,00",
-        "quantidade": 10,
-        "disponivel": true
-    }
+  "filme_favorito": {
+    "titulo": "Pânico",
+    "ano": 1994,
+    "diretor": "Wes Craven",
+    "generos": ["terror", "suspense"]
+  },
+  "aluno": {
+    "nome": "Nicolas",
+    "idade": 17,
+    "notas": [8.5, 7.0, 9.2, 6.8],
+    "aprovado": true
+  },
+  "produto": {
+    "nome": "akkon fun 60 pro",
+    "preco": 300,
+    "quantidade": 12,
+    "disponivel": true
+  }
 }
