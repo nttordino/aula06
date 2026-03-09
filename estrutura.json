@@ -1,17 +1,3 @@
-{
-    "cachorro":{
-        "nome": "Rex",
-        "idade": 4,
-        "raca": "Doberman",
-        "vacinado": "true",
-        "peso": 15,
-        "brinquedos": ["bola", "osso", "frinsbee"],
-        "dono" : {
-            "nome": "Nicolas",
-            "telefone": "11 945673849"
-        }
-    }
-}
 
 {
     "Filme-favorito":{
