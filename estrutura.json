@@ -1,0 +1,39 @@
+{
+    "cachorro":{
+        "nome": "Rex",
+        "idade": 4,
+        "raca": "Doberman",
+        "vacinado": "true",
+        "peso": 15,
+        "brinquedos": ["bola", "osso", "frinsbee"],
+        "dono" : {
+            "nome": "Nicolas",
+            "telefone": "11 945673849"
+        }
+    }
+}
+
+{
+    "Filme-favorito":{
+        "nome": "Panico",
+        "ano": 1996,
+        "Diretor": "Wes Craven",
+        "genero": "terror"
+    }
+}
+{
+    "Um-aluno":{
+        "nome": "Nicolas",
+        "idade": 17,
+        "notas": 10,
+        "aprovado": true
+    }
+}
+{
+    "Um-produto":{
+        "nome": " akko fun60 pro",
+        "preco": "$300,00",
+        "quantidade": 10,
+        "disponivel": true
+    }
+}
